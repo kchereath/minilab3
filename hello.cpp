@@ -4,7 +4,7 @@
 using namespace std;
 
 int main () {
-  cout << "He l lo   Wo  ld     !!!!!!" << endl;
+  cout << "Hello   !!!!!!" << endl;
 
   MyClass a(5);
   cout << a.getX() << endl;
